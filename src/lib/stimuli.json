@@ -1,0 +1,104 @@
+{
+  "version": "DilDedektifi-user-11-v1",
+  "tasks": [
+    {
+      "id": "01",
+      "title": "Görsel adlandırma",
+      "label": "Sesbilgisi ve anlam bilgisi",
+      "prompt": "Görsellerde ne görüyorsun, söyleyebilir misin?",
+      "sha256": "b1f74e2c3e621ab3fc69a4445c14da3da14c3e37d4ada9eaa748c21813a12860",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "02",
+      "title": "Mekânsal kavramlar",
+      "label": "Anlam bilgisi – Mekânsal kavramlar",
+      "prompt": "Çocuk nerede duruyor?",
+      "sha256": "ac545af05eff7c4b58b4c7734eb52e6280be76e710ad43c79bc4181f2efa93b6",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "03",
+      "title": "Tekil ve çoğul",
+      "label": "Biçimbilgisi – Tekil/çoğul",
+      "prompt": "Dokunduğum görseli söyler misin? Bu ne, bunlar ne?",
+      "sha256": "7fa91fbd6df1dbd18b73436a4d7d5fc76d4391870a781cba1e7292f2f995d72f",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "04",
+      "title": "Sözel tekrar",
+      "label": "Sesbilgisi – Sözel tekrar",
+      "prompt": "“Ahmet yemeğini yiyor.” / “Annem beni okuldan almaya geldi.” Beni tekrar eder misin?",
+      "sha256": "dd551c0a7e36a98f41ec57d215da5c8c1a790536265ded3e583d701d67d9d8d6",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "05",
+      "title": "Nesne işlevi açıklama",
+      "label": "Anlam bilgisi – İşlev açıklama",
+      "prompt": "Görselde ne görüyorsun, biz bunu ne için kullanırız?",
+      "sha256": "ddf1626c2e2945fa14f021c14ed7dcae4bea00ce5bdcf19d07beb9a3ad09e3cc",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "06",
+      "title": "Anlamsal ilişki",
+      "label": "Anlam bilgisi – Anlamsal ilişki",
+      "prompt": "Bu üç resimden hangisi farklı amaçla kullanılır?",
+      "sha256": "f115a011102febf4fce9dbb9e62e7509250ca81f3810832bd312951ea18763c9",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "07",
+      "title": "İyelik ve hâl ekleri",
+      "label": "Biçimbilgisi – İyelik ve hâl ekleri",
+      "prompt": "Ördek kimin? Kız ördeği kime veriyor?",
+      "sha256": "ebb5e05305f37518db05ddf31b191bbcd1e737ed7636fb7c20ea788b24f3b983",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "08",
+      "title": "Olayları sıralama",
+      "label": "Sözdizimi ve anlatı",
+      "prompt": "Burada gördüğün resimleri bana sırasıyla anlatabilir misin? Çocuk ne yapıyor?",
+      "sha256": "1aac02ecc0281dc846edb9883caa0c055bc27ed6d48f1508422d61038e2ff90d",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "09",
+      "title": "İstek bildirme",
+      "label": "Pragmatik – İstek bildirme",
+      "prompt": "Ayşe en sevdiği pembe kalemini bulamıyormuş, sence annesine ne söylemeli?",
+      "sha256": "680bd1fac07db775cec2851cb23aaae1e5bb1bcf1d56da10f1f1e402bd774e1b",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "10",
+      "title": "Öykü anlatma ve cümle kurma",
+      "label": "Anlatı ve sözdizimi",
+      "prompt": "Görselde neler görüyorsun, bana anlatır mısın? İstersen hikâye oluşturabilirsin.",
+      "sha256": "52699d5152cb2a8f525b04e3778056e0b52583cda5d368cf2865abcab146054b",
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "11",
+      "title": "Reddetme ve sosyal iletişim",
+      "label": "Pragmatik – Reddetme ve sosyal iletişim",
+      "prompt": "Arkadaşın bir oyun oynamak istiyor ama sen onun istediği oyunu sevmiyorsun. Bu durumda arkadaşına ne söylersin?",
+      "sha256": "56f9c0feb5b8a62e048983b08050e11e93acb14a38f8515b221bc164f5bcf9bf",
+      "width": 1376,
+      "height": 768
+    }
+  ]
+}

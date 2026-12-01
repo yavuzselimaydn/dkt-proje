@@ -1,0 +1,88 @@
+{
+  "version": "sentetik-demo-v2",
+  "tasks": {
+    "01": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      },
+      "instructions": "Bu sentetik anahtar yalnızca uygulama akışını denemek içindir.",
+      "examples": [
+        "DEMO-0",
+        "DEMO-1",
+        "DEMO-2"
+      ]
+    },
+    "02": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "03": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "04": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "05": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "06": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "07": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "08": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "09": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "10": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    },
+    "11": {
+      "criteria": {
+        "0": "Sentetik yanıt DEMO-0 ile işaretlendi veya verilen örnek yanıtta hedef görülmedi.",
+        "1": "Sentetik yanıt DEMO-1 ile işaretlendi veya verilen örnek yanıtta hedef kısmen görüldü.",
+        "2": "Sentetik yanıt DEMO-2 ile işaretlendi veya verilen örnek yanıtta hedef açıkça görüldü."
+      }
+    }
+  }
+}

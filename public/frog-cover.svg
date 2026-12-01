@@ -1,0 +1,42 @@
+<svg viewBox="0 0 380 220" role="img" aria-label="Büyüteciyle bahçeyi inceleyen kurbağa" xmlns="http://www.w3.org/2000/svg">
+<circle cx="230" cy="98" r="76" fill="#f4edc5"/>
+<path d="M0 190Q90 140 190 170T390 148v77H0" fill="#b5cca2"/>
+<ellipse cx="216" cy="201" rx="131" ry="16" fill="#96b6a2"/>
+<g transform="translate(86 193) scale(1.1)" fill="#76966a">
+<path d="M0 0q2-30 13-57" fill="none" stroke="#6c8a60" stroke-width="3"/>
+<path d="M5-22Q-13-23-15-42 3-40 5-22m3-12q1-20 20-24-1 16-20 24m2-9q-15-8-13-24 15 9 13 24"/>
+</g>
+<g transform="translate(315 192) scale(1.45)" fill="#76966a">
+<path d="M0 0q2-30 13-57" fill="none" stroke="#6c8a60" stroke-width="3"/>
+<path d="M5-22Q-13-23-15-42 3-40 5-22m3-12q1-20 20-24-1 16-20 24m2-9q-15-8-13-24 15 9 13 24"/>
+</g>
+<g transform="translate(203 105) scale(1.15)" stroke="#355641" stroke-width="2.2" stroke-linejoin="round">
+<ellipse cx="0" cy="48" rx="34" ry="36" fill="#80ab61"/>
+<ellipse cx="0" cy="53" rx="18" ry="23" fill="#c5d999" stroke="none"/>
+<path d="M-20 65q-26 2-20 12 9 6 31-1m28-10q27 3 20 12-13 5-29-2" fill="#80ab61"/>
+<path d="M-24 31q-26 19-16 27m65-27q21 22 43 9" stroke="#80ab61" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M-41 0q-6-21 10-26 14-4 23 9 8-3 17 0 10-16 24-9 15 8 9 25 12 31-39 34-53-1-44-33Z" fill="#80ab61"/>
+<g fill="#f6f4da" stroke="none">
+<ellipse cx="-25" cy="-13" rx="10" ry="12"/>
+<ellipse cx="26" cy="-13" rx="10" ry="12"/>
+</g>
+<g fill="#263d32" stroke="none">
+<ellipse cx="-22" cy="-12" rx="4" ry="6"/>
+<ellipse cx="29" cy="-12" rx="4" ry="6"/>
+</g>
+<path d="M-19 10q17 16 37-1" fill="none" stroke-linecap="round"/>
+<g fill="#d4b281" stroke="none">
+<ellipse cx="-30" cy="8" rx="6" ry="3"/>
+<ellipse cx="31" cy="8" rx="6" ry="3"/>
+</g>
+</g>
+<g transform="rotate(20 280 105)" stroke="#385846">
+<path d="M279 115v30" stroke-width="9" stroke-linecap="round"/>
+<circle cx="279" cy="93" r="24" fill="#d8ebe4" fill-opacity=".65" stroke-width="6"/>
+<path d="M266 91q2-10 11-11" fill="none" stroke="white" stroke-width="4"/>
+</g>
+<g transform="translate(54 218) scale(0.75)" fill="#76966a">
+<path d="M0 0q2-30 13-57" fill="none" stroke="#6c8a60" stroke-width="3"/>
+<path d="M5-22Q-13-23-15-42 3-40 5-22m3-12q1-20 20-24-1 16-20 24m2-9q-15-8-13-24 15 9 13 24"/>
+</g>
+</svg>

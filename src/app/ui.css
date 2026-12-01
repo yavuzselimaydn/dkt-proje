@@ -1,0 +1,262 @@
+/* Layout for the local workflow and its evaluation screens. */
+
+button .ico:last-child:not(:first-child) {
+  margin: 0 0 0 8px;
+}
+
+.top-mode {
+  flex-shrink: 0;
+}
+
+.row-action {
+  align-items: center;
+}
+
+.row-action > :first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.before-grid,
+.back-link,
+.save-error {
+  margin-bottom: 16px;
+}
+
+.task-context {
+  margin-bottom: 8px;
+}
+
+.task-context p,
+.evaluation-actions p,
+.section-heading h2,
+.evaluation-card h2 {
+  margin-bottom: 0;
+}
+
+.task-card,
+.task-columns > div,
+.tasklist button {
+  min-width: 0;
+}
+
+.field-detail {
+  font-weight: 450;
+  color: var(--muted);
+}
+
+.pre-wrap,
+.criteria dd {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+dialog.child,
+dialog.pause {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+dialog.child:not([open]),
+dialog.pause:not([open]) {
+  display: none;
+}
+
+dialog.child footer {
+  margin-top: 12px;
+}
+
+dialog.pause .mark {
+  margin-bottom: 16px;
+}
+
+dialog.finish-review {
+  width: min(680px, 94vw);
+  max-width: none;
+  max-height: 92dvh;
+  overflow: auto;
+  padding: clamp(14px, 3vw, 24px);
+}
+
+.review-items {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.finish-item {
+  border: 1px solid var(--line);
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--paper);
+}
+
+.finish-item .field:last-child,
+.finish-item > p:last-child {
+  margin-bottom: 0;
+}
+
+.evaluation-card .assessment {
+  min-width: 0;
+  margin-top: 14px;
+}
+
+.sample h3 {
+  margin: 8px 0 0;
+}
+
+.criteria {
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--paper);
+  margin-bottom: 14px;
+}
+
+.criteria dl {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 0;
+}
+
+.criteria dl > div {
+  display: grid;
+  grid-template-columns: 1.5rem 1fr;
+  gap: 8px;
+  align-items: start;
+  font-size: 14px;
+}
+
+.criteria dt {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.criteria dd {
+  margin: 0;
+}
+
+.criteria details {
+  margin-top: 12px;
+}
+
+.criteria summary {
+  cursor: pointer;
+}
+
+.button-link {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  padding: 10px 16px;
+  min-height: 44px;
+  background: var(--green);
+  color: white;
+  font-weight: 650;
+  border-radius: 9px;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  background: var(--forest);
+}
+
+.pill-neutral {
+  background: #f0ede0;
+  color: #514a33;
+}
+
+.pill-error {
+  background: #f6e9e3;
+  color: #993827;
+}
+
+.section-heading {
+  margin-bottom: 14px;
+}
+
+.results-table {
+  min-width: 440px;
+}
+
+.results-table small,
+.summary-pair small {
+  display: block;
+  color: var(--muted);
+  font-weight: 450;
+}
+
+.participant-link {
+  min-height: 34px;
+  padding: 0;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.summary-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.summary-pair > div {
+  border-radius: 10px;
+  background: var(--paper);
+  padding: 12px 14px;
+}
+
+.summary-pair b {
+  font-size: 1.4rem;
+}
+
+.expert-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+#msg:not(:empty) {
+  position: fixed;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 8;
+  background: var(--forest);
+  color: white;
+  border-radius: 9px;
+  padding: 10px 16px;
+}
+
+@media (max-width: 380px) {
+  #app > aside {
+    padding-inline: 12px;
+  }
+
+  #app > aside nav button {
+    padding-inline: 5px;
+  }
+
+  #app > aside nav .ico {
+    margin-right: 4px;
+  }
+
+  .top-path {
+    display: none;
+  }
+}
+
+@media (max-width: 350px) {
+  #app > aside nav button {
+    justify-content: center;
+  }
+
+  #app > aside nav .ico {
+    display: none;
+  }
+}
